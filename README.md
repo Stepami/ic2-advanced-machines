@@ -6,7 +6,7 @@ addon, running against the modern **IC2: Refactored** fork.
 - Original mod (1.2.5 … 1.12.2), by immibis and later Chocohead:
   <https://www.curseforge.com/minecraft/mc-mods/advanced-machines>
 - Target IC2 for 1.20.1+ (the fork this port depends on):
-  <https://github.com/HalfCooler/ic2>
+  <https://github.com/neo-industrial-mc/IC2R>
 
 Advanced Machines adds "heated" variants of the standard IC2 processing machines. Unlike a
 normal IC2 machine — which runs at a fixed speed scaled only by overclockers — these build up
@@ -41,7 +41,7 @@ Plus the **Sharpened Iron Plate** crafting component.
 |---|---|
 | Minecraft | 1.20.1 |
 | Forge | 47.4.20 |
-| IC2 | [IC2: Refactored](https://github.com/HalfCooler/ic2) `2.10.29-ex120` or newer |
+| IC2 | [IC2: Refactored](https://github.com/neo-industrial-mc/IC2R) `2.10.30-ex120` or newer |
 
 ## Building
 
@@ -55,7 +55,7 @@ cd ../ic2
 ./gradlew build
 
 # 2. Assemble the dev jar and drop it into this project's libs/
-jar cf ../advanced-machines/libs/ic2-forge-2.10.29-ex120-dev.jar \
+jar cf ../advanced-machines/libs/ic2-forge-2.10.30-ex120-dev.jar \
     -C build/classes/java/main . \
     -C build/resources/main .
 
@@ -112,6 +112,6 @@ has no equivalent, so this config toggle replaces it.
 
 Advanced Machines was created by **immibis** and maintained by **Chocohead**; see the
 [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/advanced-machines) for the
-original. This port targets [HalfCooler's IC2: Refactored](https://github.com/HalfCooler/ic2).
+original. This port targets [HalfCooler's IC2: Refactored](https://github.com/neo-industrial-mc/IC2R).
 IndustrialCraft 2 and Advanced Machines are the property of their respective authors; this
 repository is a compatibility port and is bound by their licensing terms.
